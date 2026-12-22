@@ -1,0 +1,6 @@
+{
+  "name": "WebCargo Freight Hub",
+  "description": "Digital air and ocean freight platform connecting freight forwarders with global airlines and ocean carriers for instant quoting, e-booking, and rate management.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
